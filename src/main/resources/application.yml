@@ -16,8 +16,8 @@ spring:
          show-sql: true  
     security:
          user:
-          name: madhav
-          password: madhav123
+          name: xyz
+          password: xyz123
 
 eureka:
         client:
